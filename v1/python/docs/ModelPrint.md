@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **config** | [**PrintConfig**](PrintConfig.md) |  | [optional] 
 **metrics** | [**PrintMetrics**](PrintMetrics.md) |  | [optional] 
 **feedback** | [**PrintFeedback**](PrintFeedback.md) |  | [optional] 
+**model_names** | **list[str]** |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

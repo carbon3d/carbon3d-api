@@ -312,7 +312,7 @@ Name | Type | Description  | Notes
 
 Resolve presigned model upload
 
-Resolve presigned model upload. Models are available for 30 days after the time of upload.
+Resolve a presigned model upload. Models are available for 30 days after the time of upload.  Before calling this endpoint, you must first upload the model file to the presigned URL obtained from the `/models/presigned` endpoint using a PUT request and capture the Etag field from the response header:  ``` curl -v -X PUT \\   -H \"Content-Type: application/octet-stream\" \\   --data-binary @{file_path} \\   \"{presigned_url}\" ```  Request payload fields: - `filename`: The filename entered in the original `/models/presigned` request - `model_etag`: ETag returned from the model data PUT request. Note that the returned Etag needs to be wrapped in double quotes: (e.g., \"\\\\\"abc123\\\\\"\") - `model_uuid`: The Carbon model UUID returned in the `/models/presigned` response - `external_id`: Optional ID for record keeping and lookup purposes 
 
 ### Example
 
@@ -376,6 +376,7 @@ void (empty response body)
 |-------------|-------------|------------------|
 **200** | Successful operation |  -  |
 **400** | Invalid input |  -  |
+**403** | Forbidden&lt;br&gt; This may occur if:  - Provided ETag does not match the uploaded file  - Model data being resolved was not succesfully PUT to presigned URL  - Caller does not have access to the model being resolved  |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 

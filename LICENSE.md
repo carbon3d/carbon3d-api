@@ -126,13 +126,13 @@ By accessing or using the API Technologies, you are agreeing to the terms below.
       Unless expressly permitted by the content owner or by applicable law, you will not, and will not permit your users or others acting on your behalf to, do the following with content returned from the APIs:
 
         1. Scrape, build databases, or otherwise create permanent copies of such content, or keep cached copies longer than permitted by the cache header;
-   
+
         2. Copy, translate, modify, create a derivative work of, sell, lease, lend, convey, distribute, publicly display, or sublicense to any third party;
-   
+
         3. Misrepresent the source or ownership; or
-   
+
         4. Remove, obscure, or alter any copyright, trademark, or other proprietary rights notices; or falsify or delete any author attributions, legal notices, or other labels of the origin or source of material.
-   
+
 7. **Brand Features; Attribution**
 
     a. **Brand Features**
@@ -192,11 +192,11 @@ By accessing or using the API Technologies, you are agreeing to the terms below.
       Unless prohibited by applicable law, if you are a business, you will defend and indemnify Carbon, and its affiliates, directors, officers, employees, and users, against all liabilities, damages, losses, costs, fees (including legal fees), and expenses relating to any allegation or third-party legal proceeding to the extent arising from:
 
       1. your misuse or your user&#39;s misuse of the API Technologies;
-      
+
       2. your user&#39;s violation of the Terms; or
-      
+
       3. any violation or your content or data routed into, through or used with the API Technologies by you and those acting on your behalf, including your users.
-   
+
 3. **General Provisions**
 
       a. **Modification**

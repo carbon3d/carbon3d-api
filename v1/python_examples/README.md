@@ -245,7 +245,7 @@ If automatic print preparation has been configured for the application the parts
 * `parts`: array of Part UUIDs (response from /parts endpoint) to be ordered.
 * `due_date`: used to prioritize part order processing.
 * `flush`: force orders to be processed for print preparation even if fewer parts than the minimum amount to fill a build platform are pending, until all parts ordered with `flush=true` are processed.
-* `build_sop_uuid`: optional reference to a Build SOP that configures parameters such as output name, resin, and print profile to use for generated builds. Generated builds will only contain parts from orders with the same Build SOP. 
+* `build_sop_uuid`: optional reference to a Build SOP that configures parameters such as output name, resin, and print profile to use for generated builds. Generated builds will only contain parts from orders with the same Build SOP.
 * `packing group`: optional string to identify part orders that should be packed into builds together. Part orders with different packing groups will be processed into different builds. Part orders with an unspecified packing_group will be treated as a separate group and will be packed together. A maximum of 40 total concurrent packing groups are permitted for 'open' and 'processing' PartOrders.
 
 Once a **part order** is submitted, **printed parts** with `production_status=waiting` are generated for the requested parts that will be packed onto a build for printing. By querying the /printed_parts endpoint for **printed parts** with a `part_order_uuid` filter, the status of packing for an order can be monitored. An order is completely packed when all associated **printed parts** have status `printing`.

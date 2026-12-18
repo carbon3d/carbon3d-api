@@ -156,7 +156,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_model_program_runs**
-> ModelProgramRuns get_model_program_runs(uuid=uuid)
+> ModelProgramRuns get_model_program_runs(uuid=uuid, summary_only=summary_only)
 
 Get a list of model program runs based on their uuids
 
@@ -192,10 +192,11 @@ with carbon3d.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = carbon3d.ModelProgramRunsApi(api_client)
     uuid = ['uuid_example'] # list[str] | An array of UUIDs (optional)
+summary_only = True # bool | If true, returns only Program level status, skipping Operation level statuses. (optional)
 
     try:
         # Get a list of model program runs based on their uuids
-        api_response = api_instance.get_model_program_runs(uuid=uuid)
+        api_response = api_instance.get_model_program_runs(uuid=uuid, summary_only=summary_only)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling ModelProgramRunsApi->get_model_program_runs: %s\n" % e)
@@ -206,6 +207,7 @@ with carbon3d.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **uuid** | [**list[str]**](str.md)| An array of UUIDs | [optional] 
+ **summary_only** | **bool**| If true, returns only Program level status, skipping Operation level statuses. | [optional] 
 
 ### Return type
 
