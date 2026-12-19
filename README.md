@@ -7,9 +7,9 @@
 6. [Feedback](#feedback)
 
 ## Getting Started
-Welcome to the Carbon DLS API. The documentation here will help you get started integrating with our API. **Note that Carbon must grant access for you to begin your integration. Please contact your Business Development Director or support@carbon3d.com if you do not yet have access.**
+**Note that Carbon must grant access for you to begin your integration. Please contact your Business Development Director or support@carbon3d.com if you do not yet have access.**
 
-The Carbon DLS API is a REST API that is built to enable outside systems to access specific information. The primary functions of the API include (a) offering access to near real-time printer and print status information and (b) enabling automatic design and print preparation actions.
+The Carbon Manufacturing API is a REST API that is built to enable outside systems to access specific information. The primary functions of the API include (a) offering access to near real-time printer and print status information and (b) enabling automatic design and print preparation actions.
 
 The documentation is intended to help you get started and provide some examples, but detailed documentation about each request can be found at [https://api.carbon3d.com/v1/api-docs/#/](https://api.carbon3d.com/v1/api-docs/#/). Note that while examples are provided in Python, the REST API itself is language-agnostic.
 
@@ -45,4 +45,4 @@ Several Python examples of common API transactions can be found in (v1/python_ex
 Read more about our Python examples [here](v1/python_examples/README.md).
 
 ## Feedback
-Please send all questions and feedback to <api-list@carbon3d.com>.
+Please send all questions and feedback to <support@carbon3d.com>.

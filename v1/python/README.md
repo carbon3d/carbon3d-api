@@ -1,6 +1,4 @@
 # carbon3d-client
-Welcome to the Carbon DLS API docs!
-
 [API Docs and Sample Code](https://github.com/carbon3d/carbon3d-api)
 
 Contact support@carbon3d.com for assistance.
@@ -213,6 +211,6 @@ Class | Method | HTTP request | Description
 
 ## Author
 
-
+support@carbon3d.com
 
 
